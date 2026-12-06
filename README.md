@@ -21,4 +21,4 @@ script.js     typing effect, scroll reveal, menu, contact form
 shreeyaphoto.jpg, *.pdf   profile photo and resume
 ```
 
-Built by [Shreeya S](https://github.com/shreeyasriram10). License: not yet specified.
+Built by [Shreeya S](https://github.com/shreeyasriram10). License: [MIT](LICENSE).
