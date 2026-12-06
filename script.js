@@ -352,11 +352,6 @@ if (contactForm) {
             return;
         }
 
-        const fullMessage = `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
-        const whatsappMessage = encodeURIComponent(fullMessage);
-        const whatsappURL = `https://wa.me/919840787075?text=${whatsappMessage}`;
-
-        window.open(whatsappURL, "_blank");
 
         // The browser will now submit the form to FormSubmit.co in a new tab.
     });
